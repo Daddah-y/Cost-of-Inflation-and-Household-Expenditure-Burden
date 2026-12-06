@@ -3,13 +3,7 @@
 
 An analysis of how inflation affects the value of money transfers (remittances) received by Kenyan households, built on an individual-level transfers survey and the official Kenya CPI. It includes exploratory analysis, an inflation stress test, and a model that predicts which recipient households are most exposed.
 
-## Files
 
-| File | What it is |
-|---|---|
-| `Untitled0_inflation_completed.ipynb` | The completed notebook, with all outputs saved |
-| `inflation_exposure_model.joblib` | Trained exposure model (Section 9 of the notebook) |
-| `individual_level_data.csv` | **Input data, not included here.** Must be supplied (2,669 rows, 5,091 columns) |
 
 ## The question
 
